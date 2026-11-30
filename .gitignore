@@ -1,0 +1,6 @@
+*.big
+__pycache__/
+*.pyc
+.DS_Store
+*.map
+*.tga
